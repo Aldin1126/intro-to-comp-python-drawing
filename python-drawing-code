@@ -1,0 +1,629 @@
+import turtle
+t = turtle.Turtle()
+s = turtle.Screen()
+t.speed(0) # 1:slowest, 3:slow, 5:normal, 10:fast, 0:fastest
+
+#wall background
+s.bgcolor("#2d2e0c")
+t.pencolor("#222303") 
+t.pensize(4)
+t.penup()
+t.goto(-270, 300)
+t.pendown()
+for x in range(7): #loop background pattern
+  for x in range(6): #1st pattern/1st row
+    t.setheading(270)
+    t.fd(40)
+    t.setheading(0)
+    t.fd(90)
+    t.setheading(90)
+    t.fd(40)
+  t.setheading(0)
+  t.fd(45)
+  t.setheading(270)
+  t.fd(40)
+  for x in range(7): #2nd pattern/2nd row
+    t.setheading(270)
+    t.fd(40)
+    t.setheading(180)
+    t.fd(90)
+    t.setheading(90)
+    t.fd(40)
+  t.setheading(0)
+  t.fd(45)
+  t.setheading(270)
+  t.fd(40)
+
+#floor
+t.setheading(0)
+t.pencolor("#010000")
+t.fillcolor("#726833")
+t.pensize(5)
+t.penup()
+t.goto(-270, -240)
+t.pendown()
+t.fd(550)
+t.penup()
+t.goto(-270, -242)
+t.pendown()
+t.begin_fill()
+t.pensize(2)
+
+for x in range(12): #loop floor pattern
+  t.setheading(270)
+  t.fd(55)
+  t.setheading(0)
+  t.fd(55)
+  t.setheading(90)
+  t.fd(55)
+t.end_fill()
+
+#logo
+t.penup()
+t.goto(-230, 270)
+t.setheading(0)
+t.pendown()
+t.pensize(5)
+t.pencolor("#010000")
+t.fillcolor("#21230a")
+t.begin_fill()
+
+for x in range(2):
+  t.fd(455)
+  t.rt(90)
+  t.fd(180)
+  t.rt(90)
+t.end_fill()
+
+t.penup()
+t.goto(-225, 210)
+t.pendown()
+t.fillcolor("#f75300")
+t.write("FIREBOY", font=("Chalkboard", 49, "bold"))
+
+t.penup()
+t.goto(40, 165)
+t.pendown()
+t.fillcolor("#f0d01f")
+t.write("&", font=("Chalkboard", 35, "bold"))
+  
+t.penup()
+t.goto(-150, 110)
+t.pendown()
+t.fillcolor("#5fc8fa")
+t.write("WATERGIRL", font=("Chalkboard", 45, "bold"))
+
+#fireboy body section
+t.penup()
+t.goto(-131, -155)
+t.pendown()
+t.pensize(2)
+t.fillcolor("#fc1d00")
+t.begin_fill()
+t.setheading(250)
+
+t.fd(33) #left arm
+
+for x in range(19):
+  t.fd(1)
+  t.lt(9.5)
+  
+t.fd(20)
+
+for x in range(15):
+  t.fd(0.2)
+  t.rt(10)
+  
+t.setheading(270)
+t.fd(56)
+
+for x in range(19):
+  t.fd(1.4)
+  t.lt(9.5)
+
+t.setheading(82)
+t.fd(20)
+
+for x in range(19): #leg gap
+  t.fd(0.4)
+  t.rt(9.5)
+  
+t.setheading(278)
+t.fd(20)
+
+for x in range(19):
+  t.fd(1.4)
+  t.lt(9.5)
+
+t.setheading(90)
+t.fd(56)
+
+for x in range(15):
+  t.fd(0.2)
+  t.rt(10)
+  
+t.fd(20)
+
+for x in range(19):
+  t.fd(1)
+  t.lt(9.5)
+  
+t.fd(33) #right arm
+
+t.end_fill()
+
+#fireboy head section
+t.penup()
+t.goto(-173, -12)
+t.pendown()
+t.fillcolor("#ff2f00")
+t.pencolor("#000000")
+t.pensize(5)
+t.begin_fill()
+t.setheading(260)
+
+for x in range(10):
+  t.fd(9.3)
+  t.lt(2.4)
+
+t.setheading(289)
+
+for x in range(14):
+  t.fd(14.5)
+  t.lt(11)
+  
+for x in range(10):
+  t.fd(10.3)
+  t.lt(3.4)
+  
+t.setheading(250)
+
+for x in range(5):
+  t.fd(7)
+  t.rt(3)
+
+t.setheading(100)
+
+for x in range(8):
+  t.fd(10)
+  t.lt(2)
+
+for x in range(3):
+  t.fd(4.7)
+  t.lt(3)
+  
+t.setheading(261)
+
+for x in range(8):
+  t.fd(5)
+  t.rt(0.3)
+  
+for x in range(8):
+  t.fd(4)
+  t.rt(2)
+  
+for x in range(8):
+  t.fd(1.7)
+  t.rt(3)
+
+t.setheading(90)
+
+for x in range(8):
+  t.fd(5)
+  t.lt(3.5)
+  
+for x in range(8):
+  t.fd(3.5)
+  t.lt(4)
+  
+t.setheading(267)
+
+for x in range(5):
+  t.fd(5)
+  t.lt(1)
+  
+for x in range(6):
+  t.fd(4.3)
+  t.rt(10)
+  
+t.setheading(270)
+  
+for x in range(6):
+  t.fd(6.5)
+  t.rt(5)
+  
+t.setheading(110)
+
+for x in range(6):
+  t.fd(7.5)
+  t.lt(1.5)
+  
+t.end_fill()
+
+#fireboy left eye section
+t.penup()
+t.goto(-143, -88)
+t.pendown()
+t.pensize(3)
+t.fillcolor("#fbe307")
+t.begin_fill()
+
+for x in range(14): 
+  t.fd(3.5)
+  t.rt(10.6)
+  
+for x in range(23): 
+  t.fd(3.1)
+  t.rt(9.4)
+  
+t.end_fill()
+t.penup()
+t.goto(-123, -81)
+t.pendown()
+t.dot(3)
+
+#fireboy right eye section
+t.penup()
+t.goto(-81, -86)
+t.pendown()
+t.pensize(3)
+t.fillcolor("#fbe307")
+t.begin_fill()
+
+for x in range(14): 
+  t.fd(2.7)
+  t.rt(10.6)
+  
+for x in range(23): 
+  t.fd(2.3)
+  t.rt(9.1)
+  
+t.end_fill()
+t.penup()
+t.goto(-73, -81)
+t.pendown()
+t.dot(3)
+
+#fireboy smile section
+t.penup()
+t.goto(-125, -121)
+t.pendown()
+t.pensize(4)
+t.setheading(325)
+
+for x in range(6):
+  t.fd(5)
+  t.lt(4)
+  
+for x in range(5):
+  t.fd(4)
+  t.lt(7)
+  
+#watergirl body section
+t.penup()
+t.goto(57, -155)
+t.pendown()
+t.pensize(2)
+t.pencolor("#000000")
+t.fillcolor("#00b5ee")
+t.begin_fill()
+t.setheading(250)
+
+t.fd(33) #left arm
+
+for x in range(19):
+  t.fd(1)
+  t.lt(9.5)
+  
+t.fd(20)
+
+for x in range(15):
+  t.fd(0.2)
+  t.rt(10)
+  
+t.setheading(270)
+t.fd(56)
+
+for x in range(19):
+  t.fd(1.4)
+  t.lt(9.5)
+
+t.setheading(82)
+t.fd(20)
+
+for x in range(19): #leg gap
+  t.fd(0.4)
+  t.rt(9.5)
+  
+t.setheading(278)
+t.fd(20)
+
+for x in range(19):
+  t.fd(1.4)
+  t.lt(9.5)
+
+t.setheading(90)
+t.fd(56)
+
+for x in range(15):
+  t.fd(0.2)
+  t.rt(10)
+  
+t.fd(20)
+
+for x in range(19):
+  t.fd(1)
+  t.lt(9.5)
+  
+t.fd(33) #right arm
+
+t.end_fill()
+
+#watergirl head section
+t.penup()
+t.goto(35, -2)
+t.pendown()
+t.fillcolor("#00c0ff")
+t.pencolor("#000000")
+t.pensize(5)
+t.begin_fill()
+t.setheading(90)
+
+for x in range(10):
+  t.fd(6)
+  t.rt(7)
+  
+t.fd(16)
+  
+for x in range(14):
+  t.fd(6)
+  t.rt(9)
+  
+for x in range(4):
+  t.fd(2.1)
+  t.rt(8.6)
+
+t.end_fill()
+  
+t.penup()
+t.goto(14, -49)
+t.pendown()
+t.begin_fill()
+t.setheading(250)
+
+for x in range(10): #left head curve
+  t.fd(6.5)
+  t.lt(5)
+    
+for x in range(10): #bottom head curve
+  t.fd(15)
+  t.lt(11)
+  
+for x in range(14): #right head curve
+  t.fd(6.4)
+  t.lt(4)
+  
+t.setheading(0)
+
+for x in range(6): #right hair side
+  t.fd(3)
+  t.rt(10)
+
+t.setheading(113)
+
+for x in range(14):
+  t.fd(6)
+  t.lt(3)
+  
+for x in range(6):
+  t.fd(3)
+  t.lt(6)
+  
+t.setheading(180)
+  
+for x in range(10):
+  t.fd(4)
+  t.lt(6)
+  
+t.setheading(300)
+
+for x in range(12):
+  t.fd(6)
+  t.lt(4.3)
+  
+t.setheading(22)
+  
+for x in range(9):
+  t.fd(4)
+  t.rt(5)
+  
+t.end_fill()
+
+t.penup()
+t.goto(70, -14)
+t.pendown()
+t.begin_fill()
+t.setheading(235)
+
+for x in range(11):
+  t.fd(6)
+  t.rt(5)
+  
+for x in range(15):
+  t.fd(2.1)
+  t.rt(8.6)
+  
+for x in range(8):
+  t.fd(6)
+  t.rt(6.5)
+  
+for x in range(8):
+  t.fd(4)
+  t.rt(11)
+  
+t.end_fill()
+
+t.penup()
+t.goto(67, -14)
+t.pendown()
+t.begin_fill()
+t.setheading(120)
+
+for x in range(7):
+  t.fd(5)
+  t.rt(4)
+  
+t.end_fill()
+  
+t.penup()
+t.goto(78, -6)
+t.pendown()
+t.begin_fill()
+t.setheading(120)
+
+for x in range(7):
+  t.fd(4)
+  t.rt(10)
+  
+t.end_fill()
+
+t.penup()
+t.goto(74, -19)
+t.pendown()
+t.fillcolor("#00c0ff")
+t.pencolor("#00c0ff")
+t.begin_fill()
+t.setheading(300)
+
+for x in range(7):
+  t.fd(6)
+  t.lt(4.3)
+  
+t.setheading(180)
+t.fd(81)
+t.setheading(10)
+
+for x in range(10):
+  t.fd(6)
+  t.lt(4.5)
+  
+t.end_fill()
+
+t.penup()
+t.goto(72, -7)
+t.pendown()
+t.pensize(8)
+t.fillcolor("#00c0ff")
+t.pencolor("#00c0ff")
+t.begin_fill()
+t.setheading(120)
+
+for x in range(7):
+  t.fd(5)
+  t.rt(4)
+  
+t.end_fill()
+
+#ponytail
+t.penup()
+t.goto(20, -124)
+t.pendown()
+t.fillcolor("#00c0ff")
+t.pencolor("#000000")
+t.pensize(5)
+t.begin_fill()
+t.setheading(250)
+t.fd(40)
+t.setheading(30)
+t.fd(40)
+t.end_fill()
+
+#watergirl left eye section
+t.penup()
+t.goto(37, -96)
+t.pendown()
+t.pencolor("#000000")
+t.fillcolor("#71fcff")
+t.pensize(3)
+t.begin_fill()
+t.setheading(0)
+t.fd(33)
+t.setheading(90)
+
+for x in range (10):
+  t.fd(3)
+  t.lt(3)
+  
+for x in range(15):
+  t.fd(2.3)
+  t.lt(9.5)
+  
+t.setheading(270)
+t.fd(25)
+  
+t.end_fill()
+
+t.penup()
+t.goto(53, -80)
+t.pendown()
+t.dot(3)
+
+#watergirl right eye section
+t.penup()
+t.goto(105, -96)
+t.pendown()
+t.pencolor("#000000")
+t.fillcolor("#71fcff")
+t.pensize(3)
+t.begin_fill()
+t.setheading(0)
+t.fd(33)
+t.setheading(90)
+
+for x in range (10):
+  t.fd(3)
+  t.lt(3)
+  
+for x in range(15):
+  t.fd(2.3)
+  t.lt(9.5)
+  
+t.setheading(270)
+t.fd(25)
+  
+t.end_fill()
+
+t.penup()
+t.goto(117, -80)
+t.pendown()
+t.dot(3)
+
+#watergirl smile section
+t.penup()
+t.goto(74, -131)
+t.pendown()
+t.pensize(4)
+t.setheading(340)
+
+for x in range(5):
+  t.fd(4)
+  t.lt(7)
+  
+for x in range(6):
+  t.fd(5)
+  t.lt(4)
+  
+#watergirl waves
+t.penup()
+t.goto(63, -131)
+t.pendown()
+t.fillcolor("#83defd")
+t.pencolor("#83defd")
+t.dot(4)
+t.penup()
+t.goto(99, -146)
+t.dot(10)
+
+t.hideturtle()
+
+#drawing could've been better. didn't manage time well, ran out of time to add gradients for characters (sorry po)
